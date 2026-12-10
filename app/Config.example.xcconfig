@@ -1,0 +1,10 @@
+// Copy to Config.xcconfig (gitignored) and fill in. Both values are optional:
+// with no client ID the app offers a fine-grained access token instead of "Sign in with GitHub",
+// and Sample mode needs neither.
+
+// The client ID of a GitHub App you register under your own account (device flow enabled,
+// repository permission Contents: read and write, installed on your data repository only).
+GITHUB_CLIENT_ID = Iv1.your-client-id-here
+
+// Your Apple developer team ID, only needed to run on a physical iPhone.
+DEVELOPMENT_TEAM = YOURTEAMID

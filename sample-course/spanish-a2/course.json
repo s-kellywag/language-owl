@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 2,
+  "kind": "course",
+  "id": "spanish-a2",
+  "title": "Spanish A2: everyday and work",
+  "level": "A2",
+  "targetLanguage": "es-MX",
+  "learnerLanguage": "en-US",
+  "ttsVoice": "es-MX",
+  "timeZone": "America/New_York",
+  "dailyMinutes": 30,
+  "primaryTrack": "work",
+  "tracks": [
+    {
+      "id": "work",
+      "label": "Work and meetings"
+    },
+    {
+      "id": "travel",
+      "label": "Travel"
+    },
+    {
+      "id": "food",
+      "label": "Food and markets"
+    },
+    {
+      "id": "neighbors",
+      "label": "Neighbors and small talk"
+    }
+  ],
+  "modules": [
+    {
+      "id": "preterite",
+      "title": "Finished past: the preterite",
+      "grammarFocus": [
+        "Regular preterite endings",
+        "Common irregular stems: ir, hacer, tener, estar, poder"
+      ],
+      "vocabularyThemes": [
+        "the weekend",
+        "office tasks",
+        "trips"
+      ]
+    },
+    {
+      "id": "imperfect",
+      "title": "Background past: the imperfect",
+      "grammarFocus": [
+        "Imperfect endings",
+        "Imperfect for habits and background, preterite for events"
+      ],
+      "vocabularyThemes": [
+        "childhood",
+        "the neighborhood",
+        "how a company started"
+      ]
+    },
+    {
+      "id": "future",
+      "title": "Plans: ir a + infinitive and the simple future",
+      "grammarFocus": [
+        "ir a + infinitive",
+        "Simple future endings and irregular stems"
+      ],
+      "vocabularyThemes": [
+        "the week ahead",
+        "travel plans",
+        "follow-ups at work"
+      ]
+    },
+    {
+      "id": "advice",
+      "title": "Advice: deber, tener que and friendly commands",
+      "grammarFocus": [
+        "deber and tener que + infinitive",
+        "Affirmative tú commands"
+      ],
+      "vocabularyThemes": [
+        "tips for a new job",
+        "health",
+        "asking for help"
+      ]
+    }
+  ],
+  "ui": {
+    "today": "Hoy",
+    "cards": "Tarjetas",
+    "activities": "Actividades",
+    "journal": "Diario",
+    "progress": "Progreso",
+    "greetingMorning": "Buenos días",
+    "greetingAfternoon": "Buenas tardes",
+    "greetingEvening": "Buenas noches",
+    "voiceSample": "Hola, ¿qué tal?",
+    "finished": "¡Listo!"
+  },
+  "license": "CC BY 4.0"
+}

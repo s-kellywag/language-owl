@@ -1,0 +1,280 @@
+{
+  "schemaVersion": 2,
+  "kind": "session",
+  "courseId": "spanish-a2",
+  "date": "2026-12-05",
+  "generated": "2026-12-04T03:30:00-05:00",
+  "generatedBy": "sample-generator",
+  "reviewStatus": "unchecked",
+  "moduleId": "advice",
+  "grammarNote": "Use deber plus an infinitive for advice and tener que plus an infinitive for what is required. For a friendly command to one person, use the él or ella form of the present.",
+  "grammarPoints": [
+    {
+      "label": "deber + infinitive",
+      "example": "for advice"
+    },
+    {
+      "label": "friendly command = él form",
+      "example": "mirar: mira, escuchar: escucha"
+    }
+  ],
+  "grammarDetail": "Irregular tú commands to learn as a set: haz (hacer), ven (venir), pon (poner), ten (tener), di (decir), ve (ir), sé (ser). Deberías is softer than debes.",
+  "targetMinutes": 35,
+  "blocks": [
+    {
+      "type": "flashcards",
+      "minutes": 10,
+      "refs": [
+        "card-es-err-ir-a",
+        "card-es-cons-deberias",
+        "card-es-cons-tengo-que",
+        "card-es-cons-prueba",
+        "card-es-cons-pregunta"
+      ]
+    },
+    {
+      "type": "activity",
+      "minutes": 5,
+      "refs": [
+        "act-es-d5-choose"
+      ]
+    },
+    {
+      "type": "activity",
+      "minutes": 5,
+      "refs": [
+        "act-es-d5-rewrite"
+      ]
+    },
+    {
+      "type": "activity",
+      "minutes": 5,
+      "refs": [
+        "act-es-d5-dialogue"
+      ]
+    },
+    {
+      "type": "journal",
+      "minutes": 10,
+      "refs": [
+        "jrn-es-d5-consejos",
+        "jrn-es-d5-class"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card-es-err-ir-a",
+      "front": "We're going to cook a paella.",
+      "back": "Vamos a cocinar una paella.",
+      "direction": "to-target",
+      "purpose": "error-return",
+      "track": "food",
+      "target": "a cocinar",
+      "speak": true,
+      "hints": [
+        "ir + a + infinitive",
+        "do not drop the little word"
+      ],
+      "errorRef": "err-es-ir-a-missing-a"
+    },
+    {
+      "id": "card-es-cons-deberias",
+      "front": "You should rest more.",
+      "back": "Deberías descansar más.",
+      "direction": "to-target",
+      "purpose": "current-module",
+      "track": "neighbors",
+      "target": "deberías",
+      "speak": true,
+      "hints": [
+        "soft advice",
+        "the verb is deber"
+      ]
+    },
+    {
+      "id": "card-es-cons-tengo-que",
+      "front": "I have to send the invoice today.",
+      "back": "Tengo que enviar la factura hoy.",
+      "direction": "to-target",
+      "purpose": "current-module",
+      "track": "work",
+      "target": "tengo que",
+      "speak": true,
+      "hints": [
+        "an obligation",
+        "the verb is tener"
+      ]
+    },
+    {
+      "id": "card-es-cons-prueba",
+      "front": "Try the soup, it's delicious! (to a friend)",
+      "back": "¡Prueba la sopa, está deliciosa!",
+      "direction": "to-target",
+      "purpose": "current-module",
+      "track": "food",
+      "target": "prueba",
+      "speak": true,
+      "hints": [
+        "a friendly command",
+        "the verb is probar"
+      ]
+    },
+    {
+      "id": "card-es-cons-pregunta",
+      "front": "Pregunta en la recepción.",
+      "back": "Ask at the front desk.",
+      "direction": "from-target",
+      "purpose": "current-module",
+      "track": "travel",
+      "target": "pregunta",
+      "speak": true
+    }
+  ],
+  "activities": [
+    {
+      "id": "act-es-d5-choose",
+      "type": "choose",
+      "title": "Advice or obligation?",
+      "instructions": "Pick the form that fits the situation.",
+      "items": [
+        {
+          "id": "item-es-d5-c1",
+          "stem": "Para el viaje de trabajo, ___ llevar el pasaporte.",
+          "options": [
+            "tienes que",
+            "tienes",
+            "hay"
+          ],
+          "answer": "tienes que",
+          "track": "work",
+          "target": "tienes que",
+          "explanation": "A real requirement takes tener que plus an infinitive."
+        },
+        {
+          "id": "item-es-d5-c2",
+          "stem": "Si estás cansado, ___ dormir más.",
+          "options": [
+            "debes",
+            "tienes",
+            "hay"
+          ],
+          "answer": "debes",
+          "track": "neighbors",
+          "target": "debes",
+          "explanation": "Advice: deber plus an infinitive, with no que."
+        },
+        {
+          "id": "item-es-d5-c3",
+          "stem": "En la reunión, ___ despacio y claro.",
+          "options": [
+            "habla",
+            "hablas",
+            "hablar"
+          ],
+          "answer": "habla",
+          "track": "work",
+          "target": "habla",
+          "explanation": "A friendly command to one person uses the él form."
+        }
+      ]
+    },
+    {
+      "id": "act-es-d5-rewrite",
+      "type": "rewrite",
+      "title": "Make it a friendly command",
+      "instructions": "Rewrite the advice as a command to a friend, starting with the words given.",
+      "items": [
+        {
+          "id": "item-es-d5-r1",
+          "source": "Necesitas revisar el contrato.",
+          "trigger": "Por favor,",
+          "accept": [
+            "Por favor, revisa el contrato."
+          ],
+          "target": "revisa",
+          "track": "work",
+          "explanation": "Command to one person: the él form of revisar."
+        },
+        {
+          "id": "item-es-d5-r2",
+          "source": "Necesitas comer más verdura.",
+          "trigger": "Por favor,",
+          "accept": [
+            "Por favor, come más verdura."
+          ],
+          "target": "come",
+          "track": "food",
+          "explanation": "Command to one person: the él form of comer."
+        }
+      ]
+    },
+    {
+      "id": "act-es-d5-dialogue",
+      "type": "dialogue",
+      "title": "Tips for a new colleague",
+      "instructions": "Fill each gap with a friendly command of the verb in brackets.",
+      "context": "A new colleague asks you for tips.",
+      "items": [
+        {
+          "id": "item-es-d5-d1",
+          "speaker": "Diego",
+          "stem": "Es mi primera semana. ¿Algún consejo?",
+          "track": "work"
+        },
+        {
+          "id": "item-es-d5-d2",
+          "speaker": "You",
+          "stem": "Claro. ___ a todo el equipo el primer día.",
+          "track": "work",
+          "lemma": "saludar",
+          "accept": [
+            "Saluda"
+          ],
+          "target": "saluda",
+          "explanation": "Command to one person: él form of saludar."
+        },
+        {
+          "id": "item-es-d5-d3",
+          "speaker": "Diego",
+          "stem": "¿Y con el jefe?",
+          "track": "work"
+        },
+        {
+          "id": "item-es-d5-d4",
+          "speaker": "You",
+          "stem": "___ preguntas, a él le gusta explicar.",
+          "track": "work",
+          "lemma": "hacer",
+          "accept": [
+            "Haz"
+          ],
+          "target": "haz",
+          "explanation": "hacer has a short irregular command: haz."
+        }
+      ]
+    }
+  ],
+  "journal": [
+    {
+      "id": "jrn-es-d5-consejos",
+      "when": "daily",
+      "prompt": "Una amiga empieza un trabajo nuevo. Escríbele tres consejos.",
+      "promptGloss": "A friend is starting a new job. Write her three pieces of advice.",
+      "suggestedLength": "3 sentences",
+      "targetStructures": [
+        "deber",
+        "tener que",
+        "tú commands"
+      ],
+      "track": "work"
+    },
+    {
+      "id": "jrn-es-d5-class",
+      "when": "after-class",
+      "prompt": "¿Qué practicaste hoy en tu clase? Escribe dos o tres frases.",
+      "promptGloss": "What did you practice in your class today? Write two or three sentences.",
+      "suggestedLength": "2 to 3 sentences"
+    }
+  ]
+}

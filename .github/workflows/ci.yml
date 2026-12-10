@@ -1,0 +1,30 @@
+name: CI
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  checker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python tools/check_session.py sample-course/spanish-a2 sample-course/french-a1
+      - run: python -m unittest discover -s tools/tests -v
+  app:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Pick an iPhone simulator
+        id: sim
+        run: |
+          udid=$(xcrun simctl list devices available -j | python3 -c "import json,sys;d=json.load(sys.stdin)['devices'];print(next(x['udid'] for k in sorted(d,reverse=True) if 'iOS' in k for x in d[k] if x['name'].startswith('iPhone')))")
+          echo "udid=$udid" >> "$GITHUB_OUTPUT"
+      - run: brew install xcodegen
+      - name: Generate the Xcode project
+        working-directory: app
+        run: xcodegen generate
+      - name: Build and test
+        working-directory: app
+        run: xcodebuild -project LanguageOwl.xcodeproj -scheme LanguageOwl -destination "id=${{ steps.sim.outputs.udid }}" CODE_SIGNING_ALLOWED=NO test

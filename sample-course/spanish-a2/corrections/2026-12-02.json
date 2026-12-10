@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "kind": "corrections",
+  "courseId": "spanish-a2",
+  "sessionDate": "2026-12-02",
+  "generated": "2026-12-02T23:30:00-05:00",
+  "journal": [
+    {
+      "promptId": "jrn-es-d2-problem",
+      "corrected": "La semana pasada tuve un problema con un proveedor. El envío no llegó a tiempo y el cliente estaba enojado. Llamé al proveedor y él dijo que el camión tenía un problema. Al final resolvimos el problema y el cliente recibió todo el lunes.",
+      "fixes": [
+        {
+          "wrong": "decía",
+          "right": "dijo",
+          "reason": "He said it once, on the call: a single event takes the preterite.",
+          "errorType": "tense-choice"
+        },
+        {
+          "wrong": "en el lunes",
+          "right": "el lunes",
+          "reason": "Days of the week take el with no preposition: el lunes means on Monday.",
+          "errorType": "preposition"
+        }
+      ],
+      "praise": "Good mix of tenses: estaba and tenía set the scene while llegó and resolvimos move the story."
+    }
+  ],
+  "responses": [],
+  "newErrors": [
+    "err-es-en-before-day"
+  ],
+  "captureReplies": [
+    {
+      "captureId": "cap-20261202-2040-c3d4",
+      "status": "queued",
+      "note": "Planned for the session on Dec 4, with plans and the future.",
+      "sessionDate": "2026-12-04"
+    }
+  ]
+}

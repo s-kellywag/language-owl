@@ -1,0 +1,288 @@
+{
+  "schemaVersion": 2,
+  "kind": "session",
+  "courseId": "spanish-a2",
+  "date": "2026-12-04",
+  "generated": "2026-12-03T03:30:00-05:00",
+  "generatedBy": "sample-generator",
+  "reviewStatus": "unchecked",
+  "moduleId": "future",
+  "grammarNote": "For plans, use a form of ir, then a, then the infinitive. The simple future adds its endings to the whole infinitive.",
+  "grammarPoints": [
+    {
+      "label": "ir + a + infinitive",
+      "example": "for plans already decided"
+    },
+    {
+      "label": "future: -é, -ás, -á, -emos, -án",
+      "example": "hablar: hablo, hablaré"
+    }
+  ],
+  "grammarDetail": "Irregular future stems: salir becomes saldr-, tener becomes tendr-, hacer becomes har-, poder becomes podr-. Both forms are fine for plans; the simple future sounds a little more formal or more certain.",
+  "targetMinutes": 35,
+  "blocks": [
+    {
+      "type": "flashcards",
+      "minutes": 10,
+      "refs": [
+        "card-es-fut-escribire",
+        "card-es-fut-voy-a-llamar",
+        "card-es-fut-vamos-a-cenar",
+        "card-es-fut-saldra",
+        "card-es-fut-tendremos"
+      ]
+    },
+    {
+      "type": "activity",
+      "minutes": 5,
+      "refs": [
+        "act-es-d4-choose"
+      ]
+    },
+    {
+      "type": "activity",
+      "minutes": 5,
+      "refs": [
+        "act-es-d4-rewrite"
+      ]
+    },
+    {
+      "type": "activity",
+      "minutes": 5,
+      "refs": [
+        "act-es-d4-dialogue"
+      ]
+    },
+    {
+      "type": "journal",
+      "minutes": 10,
+      "refs": [
+        "jrn-es-d4-planes",
+        "jrn-es-d4-class"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card-es-fut-escribire",
+      "front": "I'll write to you tomorrow with the details.",
+      "back": "Le escribiré mañana con los detalles.",
+      "direction": "to-target",
+      "purpose": "capture",
+      "track": "work",
+      "target": "escribiré",
+      "speak": true,
+      "hints": [
+        "a polite promise in an email",
+        "the verb is escribir"
+      ],
+      "captureRef": "cap-20261202-2040-c3d4"
+    },
+    {
+      "id": "card-es-fut-voy-a-llamar",
+      "front": "I'm going to call the bank.",
+      "back": "Voy a llamar al banco.",
+      "direction": "to-target",
+      "purpose": "current-module",
+      "track": "work",
+      "target": "voy a llamar",
+      "speak": true,
+      "hints": [
+        "ir + a + infinitive",
+        "the verb is llamar"
+      ]
+    },
+    {
+      "id": "card-es-fut-vamos-a-cenar",
+      "front": "We're going to have dinner at a new restaurant.",
+      "back": "Vamos a cenar en un restaurante nuevo.",
+      "direction": "to-target",
+      "purpose": "current-module",
+      "track": "food",
+      "target": "vamos a cenar",
+      "speak": true,
+      "hints": [
+        "a plan for us",
+        "the verb is cenar"
+      ]
+    },
+    {
+      "id": "card-es-fut-saldra",
+      "front": "The flight will leave at eight.",
+      "back": "El vuelo saldrá a las ocho.",
+      "direction": "to-target",
+      "purpose": "current-module",
+      "track": "travel",
+      "target": "saldrá",
+      "speak": true,
+      "hints": [
+        "salir is irregular in the future",
+        "the stem is saldr-"
+      ]
+    },
+    {
+      "id": "card-es-fut-tendremos",
+      "front": "We will have more time next week.",
+      "back": "Tendremos más tiempo la próxima semana.",
+      "direction": "to-target",
+      "purpose": "current-module",
+      "track": "work",
+      "target": "tendremos",
+      "speak": true,
+      "hints": [
+        "tener is irregular in the future",
+        "nosotros form"
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "act-es-d4-choose",
+      "type": "choose",
+      "title": "Plans and predictions",
+      "instructions": "Pick the form that talks about the future.",
+      "items": [
+        {
+          "id": "item-es-d4-c1",
+          "stem": "Mañana mis compañeros ___ a presentar el informe.",
+          "options": [
+            "van",
+            "vamos",
+            "fueron"
+          ],
+          "answer": "van",
+          "track": "work",
+          "target": "van",
+          "explanation": "ellos form of ir, then a and the infinitive."
+        },
+        {
+          "id": "item-es-d4-c2",
+          "stem": "El año que viene ___ un curso de cocina.",
+          "options": [
+            "haré",
+            "hago",
+            "hice"
+          ],
+          "answer": "haré",
+          "track": "food",
+          "target": "haré",
+          "explanation": "hacer has the future stem har-."
+        },
+        {
+          "id": "item-es-d4-c3",
+          "stem": "Creo que ___ mucho calor en la playa.",
+          "options": [
+            "hará",
+            "hace",
+            "hizo"
+          ],
+          "answer": "hará",
+          "track": "travel",
+          "target": "hará",
+          "explanation": "A prediction about weather: future of hacer."
+        }
+      ]
+    },
+    {
+      "id": "act-es-d4-rewrite",
+      "type": "rewrite",
+      "title": "From today to tomorrow",
+      "instructions": "Rewrite the sentence about the future, starting with the words given.",
+      "items": [
+        {
+          "id": "item-es-d4-r1",
+          "source": "Hoy termino el presupuesto.",
+          "trigger": "Mañana",
+          "accept": [
+            "Mañana terminaré el presupuesto.",
+            "Mañana voy a terminar el presupuesto."
+          ],
+          "target": "terminaré",
+          "track": "work",
+          "explanation": "Either the simple future or ir a + infinitive works here."
+        },
+        {
+          "id": "item-es-d4-r2",
+          "source": "Este año visito a mis vecinos de Chile.",
+          "trigger": "El año que viene",
+          "accept": [
+            "El año que viene visitaré a mis vecinos de Chile.",
+            "El año que viene voy a visitar a mis vecinos de Chile."
+          ],
+          "target": "visitaré",
+          "track": "neighbors",
+          "explanation": "A plan for next year: future, yo form."
+        }
+      ]
+    },
+    {
+      "id": "act-es-d4-dialogue",
+      "type": "dialogue",
+      "title": "Planning the week",
+      "instructions": "Fill each gap with a future form of the verb in brackets.",
+      "context": "Your manager asks about the week ahead.",
+      "items": [
+        {
+          "id": "item-es-d4-d1",
+          "speaker": "Carmen",
+          "stem": "¿Qué planes tienes para esta semana?",
+          "track": "work"
+        },
+        {
+          "id": "item-es-d4-d2",
+          "speaker": "You",
+          "stem": "El lunes ___ con el equipo de ventas.",
+          "track": "work",
+          "lemma": "reunirse",
+          "accept": [
+            "me reuniré",
+            "me voy a reunir",
+            "voy a reunirme"
+          ],
+          "target": "me reuniré",
+          "explanation": "reunirse keeps its pronoun: me reuniré."
+        },
+        {
+          "id": "item-es-d4-d3",
+          "speaker": "Carmen",
+          "stem": "Perfecto. ¿Y el informe?",
+          "track": "work"
+        },
+        {
+          "id": "item-es-d4-d4",
+          "speaker": "You",
+          "stem": "Lo ___ el jueves por la tarde.",
+          "track": "work",
+          "lemma": "enviar",
+          "accept": [
+            "enviaré",
+            "voy a enviar"
+          ],
+          "target": "enviaré",
+          "explanation": "A promise about Thursday: future, yo form."
+        }
+      ]
+    }
+  ],
+  "journal": [
+    {
+      "id": "jrn-es-d4-planes",
+      "when": "daily",
+      "prompt": "¿Qué planes tienes para el fin de semana que viene? Escribe tres o cuatro frases.",
+      "promptGloss": "What are your plans for next weekend? Write three or four sentences.",
+      "suggestedLength": "3 to 4 sentences",
+      "targetStructures": [
+        "ir a + infinitive",
+        "future"
+      ],
+      "track": "neighbors"
+    },
+    {
+      "id": "jrn-es-d4-class",
+      "when": "after-class",
+      "prompt": "¿Qué practicaste hoy en tu clase? Escribe dos o tres frases.",
+      "promptGloss": "What did you practice in your class today? Write two or three sentences.",
+      "suggestedLength": "2 to 3 sentences"
+    }
+  ]
+}

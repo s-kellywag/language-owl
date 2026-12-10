@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 2,
+  "kind": "answers",
+  "courseId": "spanish-a2",
+  "sessionDate": "2026-12-03",
+  "device": "iphone",
+  "appVersion": "1.0 (1)",
+  "updated": "2026-12-03T19:45:00-05:00",
+  "minutes": 33,
+  "classToday": false,
+  "reviews": [
+    {
+      "itemId": "card-es-imp-trabajaba",
+      "at": "2026-12-03T19:00:00-05:00",
+      "grade": "good",
+      "deck": "today",
+      "hintsUsed": 0
+    },
+    {
+      "itemId": "card-es-imp-viviamos",
+      "at": "2026-12-03T19:01:00-05:00",
+      "grade": "easy",
+      "deck": "today",
+      "hintsUsed": 0
+    },
+    {
+      "itemId": "card-es-imp-hacia",
+      "at": "2026-12-03T19:02:00-05:00",
+      "grade": "hard",
+      "deck": "today",
+      "hintsUsed": 1
+    },
+    {
+      "itemId": "card-es-imp-ibamos",
+      "at": "2026-12-03T19:03:00-05:00",
+      "grade": "again",
+      "deck": "today",
+      "hintsUsed": 1
+    },
+    {
+      "itemId": "card-es-pret-tuvimos",
+      "at": "2026-12-03T19:04:00-05:00",
+      "grade": "good",
+      "deck": "today",
+      "hintsUsed": 0
+    }
+  ],
+  "responses": [
+    {
+      "itemId": "item-es-d3-c1",
+      "at": "2026-12-03T19:10:00-05:00",
+      "response": "estaba",
+      "result": "right",
+      "attempt": 1
+    },
+    {
+      "itemId": "item-es-d3-c2",
+      "at": "2026-12-03T19:11:00-05:00",
+      "response": "comía",
+      "result": "right",
+      "attempt": 1
+    },
+    {
+      "itemId": "item-es-d3-c3",
+      "at": "2026-12-03T19:12:00-05:00",
+      "response": "habló",
+      "result": "wrong",
+      "attempt": 1
+    },
+    {
+      "itemId": "item-es-d3-r1",
+      "at": "2026-12-03T19:13:00-05:00",
+      "response": "Antes usaba el tren para ir al trabajo.",
+      "result": "right",
+      "attempt": 1
+    },
+    {
+      "itemId": "item-es-d3-r2",
+      "at": "2026-12-03T19:14:00-05:00",
+      "response": "Antes mis vecinos tenian un perro.",
+      "result": "right-accent-missing",
+      "attempt": 1
+    },
+    {
+      "itemId": "item-es-d3-d2",
+      "at": "2026-12-03T19:15:00-05:00",
+      "response": "éramos",
+      "result": "right",
+      "attempt": 1
+    },
+    {
+      "itemId": "item-es-d3-d4",
+      "at": "2026-12-03T19:16:00-05:00",
+      "response": "teníamos",
+      "result": "right",
+      "attempt": 1
+    }
+  ],
+  "journal": [
+    {
+      "promptId": "jrn-es-d3-barrio",
+      "at": "2026-12-03T19:40:00-05:00",
+      "text": "Cuando era pequeño, mi barrio era muy tranquilo. Había un parque grande y los niños jugaron allí todas las tardes. Mi vecino tenía una tienda pequeña y siempre me daba caramelos."
+    }
+  ]
+}

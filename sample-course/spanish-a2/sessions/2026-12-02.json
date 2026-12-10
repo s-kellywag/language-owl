@@ -1,0 +1,283 @@
+{
+  "schemaVersion": 2,
+  "kind": "session",
+  "courseId": "spanish-a2",
+  "date": "2026-12-02",
+  "generated": "2026-12-01T03:30:00-05:00",
+  "generatedBy": "sample-generator",
+  "reviewStatus": "unchecked",
+  "moduleId": "preterite",
+  "grammarNote": "Some common verbs change their stem in the preterite. Learn them as a set: hacer, tener, estar and poder.",
+  "grammarPoints": [
+    {
+      "label": "hacer: hic-",
+      "example": "the él form is spelled with z"
+    },
+    {
+      "label": "tener: tuv-, estar: estuv-, poder: pud-"
+    }
+  ],
+  "grammarDetail": "Irregular preterite stems take endings without accents: -e, -iste, -o, -imos, -ieron. hacer: hice, hiciste, hizo. tener: tuve, tuviste, tuvo. estar: estuve, estuviste, estuvo. poder: pude, pudiste, pudo. haber has one useful form here: hubo (there was).",
+  "targetMinutes": 35,
+  "blocks": [
+    {
+      "type": "flashcards",
+      "minutes": 10,
+      "refs": [
+        "card-es-recibo",
+        "card-es-pret-hice",
+        "card-es-pret-tuvimos",
+        "card-es-pret-estuve",
+        "card-es-err-cocine"
+      ]
+    },
+    {
+      "type": "activity",
+      "minutes": 5,
+      "refs": [
+        "act-es-d2-choose"
+      ]
+    },
+    {
+      "type": "activity",
+      "minutes": 5,
+      "refs": [
+        "act-es-d2-rewrite"
+      ]
+    },
+    {
+      "type": "activity",
+      "minutes": 5,
+      "refs": [
+        "act-es-d2-dialogue"
+      ]
+    },
+    {
+      "type": "journal",
+      "minutes": 10,
+      "refs": [
+        "jrn-es-d2-problem",
+        "jrn-es-d2-class"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card-es-recibo",
+      "front": "the receipt (at a shop)",
+      "back": "el recibo",
+      "direction": "to-target",
+      "purpose": "capture",
+      "track": "food",
+      "target": "recibo",
+      "speak": true,
+      "hints": [
+        "a masculine noun",
+        "related to recibir"
+      ],
+      "captureRef": "cap-20261201-1912-a1b2"
+    },
+    {
+      "id": "card-es-pret-hice",
+      "front": "I did the grocery shopping on Friday.",
+      "back": "Hice la compra el viernes.",
+      "direction": "to-target",
+      "purpose": "current-module",
+      "track": "food",
+      "target": "hice",
+      "speak": true,
+      "hints": [
+        "hacer is irregular in the preterite",
+        "the stem changes to hic-"
+      ]
+    },
+    {
+      "id": "card-es-pret-tuvimos",
+      "front": "We had a meeting with the new client.",
+      "back": "Tuvimos una reunión con el cliente nuevo.",
+      "direction": "to-target",
+      "purpose": "current-module",
+      "track": "work",
+      "target": "tuvimos",
+      "speak": true,
+      "hints": [
+        "tener is irregular: tuv-",
+        "nosotros form"
+      ]
+    },
+    {
+      "id": "card-es-pret-estuve",
+      "front": "I was in Valencia for three days.",
+      "back": "Estuve en Valencia tres días.",
+      "direction": "to-target",
+      "purpose": "current-module",
+      "track": "travel",
+      "target": "estuve",
+      "speak": true,
+      "hints": [
+        "estar, a finished period",
+        "the stem is estuv-"
+      ]
+    },
+    {
+      "id": "card-es-err-cocine",
+      "front": "I cooked rice for dinner on Saturday.",
+      "back": "El sábado cociné arroz para la cena.",
+      "direction": "to-target",
+      "purpose": "error-return",
+      "track": "food",
+      "target": "cociné",
+      "speak": true,
+      "hints": [
+        "one meal on one day",
+        "the verb is cocinar"
+      ],
+      "errorRef": "err-es-cocine-imperfect"
+    }
+  ],
+  "activities": [
+    {
+      "id": "act-es-d2-choose",
+      "type": "choose",
+      "title": "Irregular stems",
+      "instructions": "Pick the correct preterite form.",
+      "items": [
+        {
+          "id": "item-es-d2-c1",
+          "stem": "¿___ terminar el proyecto a tiempo?",
+          "options": [
+            "Pudiste",
+            "Podiste",
+            "Puedes"
+          ],
+          "answer": "Pudiste",
+          "track": "work",
+          "target": "pudiste",
+          "explanation": "poder has the stem pud- in the preterite."
+        },
+        {
+          "id": "item-es-d2-c2",
+          "stem": "El equipo ___ un buen trabajo este mes.",
+          "options": [
+            "hizo",
+            "hació",
+            "hace"
+          ],
+          "answer": "hizo",
+          "track": "work",
+          "target": "hizo",
+          "explanation": "hacer is irregular; the él form is spelled with z to keep the sound."
+        },
+        {
+          "id": "item-es-d2-c3",
+          "stem": "Nosotros ___ en el hotel dos noches.",
+          "options": [
+            "estuvimos",
+            "estamos",
+            "estábamos"
+          ],
+          "answer": "estuvimos",
+          "track": "travel",
+          "target": "estuvimos",
+          "explanation": "Two nights, now over: preterite of estar."
+        }
+      ]
+    },
+    {
+      "id": "act-es-d2-rewrite",
+      "type": "rewrite",
+      "title": "Yesterday and last Friday",
+      "instructions": "Rewrite the sentence in the past, starting with the words given.",
+      "items": [
+        {
+          "id": "item-es-d2-r1",
+          "source": "Tengo una llamada con el proveedor.",
+          "trigger": "Ayer",
+          "accept": [
+            "Ayer tuve una llamada con el proveedor."
+          ],
+          "target": "tuve",
+          "track": "work",
+          "explanation": "tener becomes tuve in the preterite."
+        },
+        {
+          "id": "item-es-d2-r2",
+          "source": "Mis vecinos hacen una fiesta.",
+          "trigger": "El viernes",
+          "accept": [
+            "El viernes mis vecinos hicieron una fiesta."
+          ],
+          "target": "hicieron",
+          "track": "neighbors",
+          "explanation": "ellos form of hacer in the preterite."
+        }
+      ]
+    },
+    {
+      "id": "act-es-d2-dialogue",
+      "type": "dialogue",
+      "title": "Back from a trip",
+      "instructions": "Fill each gap with the right form of the verb in brackets.",
+      "context": "A colleague asks about your trip.",
+      "items": [
+        {
+          "id": "item-es-d2-d1",
+          "speaker": "Luis",
+          "stem": "¿Qué tal el viaje a Valencia?",
+          "track": "travel"
+        },
+        {
+          "id": "item-es-d2-d2",
+          "speaker": "You",
+          "stem": "Genial, aunque ___ mucho tráfico el primer día.",
+          "track": "travel",
+          "lemma": "haber",
+          "accept": [
+            "hubo"
+          ],
+          "target": "hubo",
+          "explanation": "There was, as a single event: hubo."
+        },
+        {
+          "id": "item-es-d2-d3",
+          "speaker": "Luis",
+          "stem": "¿Y el hotel?",
+          "track": "travel"
+        },
+        {
+          "id": "item-es-d2-d4",
+          "speaker": "You",
+          "stem": "Muy cómodo. Ya ___ a la oficina con energía.",
+          "track": "work",
+          "lemma": "volver",
+          "accept": [
+            "volví"
+          ],
+          "target": "volví",
+          "explanation": "I came back: preterite, yo form."
+        }
+      ]
+    }
+  ],
+  "journal": [
+    {
+      "id": "jrn-es-d2-problem",
+      "when": "daily",
+      "prompt": "Cuenta un problema que tuviste en el trabajo y cómo lo resolviste.",
+      "promptGloss": "Describe a problem you had at work and how you solved it.",
+      "suggestedLength": "4 to 5 sentences",
+      "targetStructures": [
+        "preterite",
+        "irregular stems"
+      ],
+      "track": "work"
+    },
+    {
+      "id": "jrn-es-d2-class",
+      "when": "after-class",
+      "prompt": "¿Qué practicaste hoy en tu clase? Escribe dos o tres frases.",
+      "promptGloss": "What did you practice in your class today? Write two or three sentences.",
+      "suggestedLength": "2 to 3 sentences"
+    }
+  ]
+}

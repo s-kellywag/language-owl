@@ -1,0 +1,100 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "schema/answers.schema.json",
+  "title": "Answers file (answers/YYYY-MM-DD.json): what the learner did, written by the app, read by the nightly agent",
+  "$comment": "Version 2. One file per session day; the app rewrites the whole file on each sync and is its only writer. Card state (box, due day) is derived from the review log, so the app and the agent compute the same schedule. Images attached to a note (captures[].images) are separate JPEG files the app writes under answers/images/<day>/ before the answers file that names them; this optional field was added within version 2, so older files stay valid.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "kind", "courseId", "sessionDate", "device", "updated", "minutes", "reviews", "responses", "journal"],
+  "properties": {
+    "schemaVersion": {"const": 2},
+    "kind": {"const": "answers"},
+    "courseId": {"type": "string", "pattern": "^[a-z0-9-]{2,40}$"},
+    "sessionDate": {"$ref": "#/$defs/date", "description": "The session these answers belong to (R6)."},
+    "device": {"type": "string", "maxLength": 40, "description": "A label such as 'iphone'. No serial numbers."},
+    "appVersion": {"type": "string", "maxLength": 20},
+    "updated": {"$ref": "#/$defs/timestamp"},
+    "minutes": {"type": "integer", "minimum": 0, "maximum": 300},
+    "classToday": {"type": "boolean", "description": "The learner switched on 'I had a class today'."},
+    "reviews": {
+      "type": "array",
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["itemId", "at", "grade"],
+        "properties": {
+          "itemId": {"$ref": "#/$defs/id"},
+          "at": {"$ref": "#/$defs/timestamp"},
+          "grade": {"enum": ["again", "hard", "good", "easy"]},
+          "typed": {"type": "string", "maxLength": 300},
+          "hintsUsed": {"type": "integer", "minimum": 0, "maximum": 3},
+          "deck": {"type": "string", "maxLength": 30, "description": "'today', or a track id for a topic deck."}
+        }
+      }
+    },
+    "responses": {
+      "type": "array",
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["itemId", "at", "response", "result"],
+        "properties": {
+          "itemId": {"$ref": "#/$defs/id"},
+          "at": {"$ref": "#/$defs/timestamp"},
+          "response": {"type": "string", "maxLength": 400},
+          "result": {"enum": ["right", "right-accent-missing", "wrong", "not-matched"]},
+          "attempt": {"type": "integer", "minimum": 1, "maximum": 5}
+        }
+      }
+    },
+    "journal": {
+      "type": "array",
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["promptId", "at", "text"],
+        "properties": {
+          "promptId": {"$ref": "#/$defs/id"},
+          "at": {"$ref": "#/$defs/timestamp"},
+          "text": {"type": "string", "maxLength": 5000}
+        }
+      }
+    },
+    "flags": {
+      "type": "array", "description": "'Sounds off?' flags on items the learner doubted.",
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["itemId", "at"],
+        "properties": {
+          "itemId": {"$ref": "#/$defs/id"},
+          "at": {"$ref": "#/$defs/timestamp"},
+          "comment": {"type": "string", "maxLength": 300}
+        }
+      }
+    },
+    "captures": {
+      "type": "array", "description": "Notes saved during the day with the + button. Each gets a reply in the next corrections file (R13).",
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["id", "at", "kind", "text"],
+        "properties": {
+          "id": {"$ref": "#/$defs/id"},
+          "at": {"$ref": "#/$defs/timestamp"},
+          "kind": {"enum": ["forgot-word", "want-to-say", "need-topic", "struggle-with", "revisit", "drill-this"], "description": "drill-this: build drills from what the note (usually its images) shows."},
+          "text": {"type": "string", "minLength": 1, "maxLength": 500},
+          "track": {"type": "string", "pattern": "^[a-z0-9-]{2,30}$"},
+          "itemId": {"$ref": "#/$defs/id"},
+          "images": {
+            "type": "array", "minItems": 1, "maxItems": 10,
+            "description": "Screenshots or photos attached to the note (R14). JPEG, longest side at most 1600 px, written by the app before this file.",
+            "items": {
+              "type": "object", "additionalProperties": false, "required": ["path"],
+              "properties": {
+                "path": {"type": "string", "pattern": "^answers/images/\\d{4}-\\d{2}-\\d{2}/cap-[a-z0-9-]{3,60}-([1-9]|10)\\.jpg$",
+                         "description": "Data-repository path: answers/images/<the note's day>/<capture id>-<n>.jpg."},
+                "caption": {"type": "string", "minLength": 1, "maxLength": 200, "description": "The learner's optional words about this image."}
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "date": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
+    "timestamp": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}(:\\d{2})?([+-]\\d{2}:\\d{2}|Z)$"},
+    "id": {"type": "string", "pattern": "^(card|act|item|jrn|cap)-[a-z0-9-]{3,60}$"}
+  }
+}

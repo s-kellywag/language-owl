@@ -1,0 +1,310 @@
+{
+  "schemaVersion": 2,
+  "kind": "session",
+  "courseId": "spanish-a2",
+  "date": "2026-12-06",
+  "generated": "2026-12-05T03:30:00-05:00",
+  "generatedBy": "sample-generator",
+  "reviewStatus": "unchecked",
+  "moduleId": "advice",
+  "grammarNote": "Signs, menus and polite requests to a client use usted commands. Swap the vowel: -ar verbs end in -e (hablar: hable) and -er or -ir verbs end in -a (comer: coma).",
+  "grammarPoints": [
+    {
+      "label": "usted command: swap the vowel",
+      "example": "hablar: hable, comer: coma"
+    }
+  ],
+  "grammarDetail": "Usted commands come from the yo form of the present, so irregular stems carry over: tengo gives tenga, hago gives haga. Put pronouns on the end: dígame, siéntese.",
+  "targetMinutes": 35,
+  "blocks": [
+    {
+      "type": "flashcards",
+      "minutes": 10,
+      "refs": [
+        "card-es-err-deber",
+        "card-es-menu-plato-fuerte",
+        "card-es-menu-postre",
+        "card-es-menu-pida",
+        "card-es-menu-pregunte",
+        "card-es-menu-abierto",
+        "card-es-usted-envie"
+      ]
+    },
+    {
+      "type": "activity",
+      "minutes": 5,
+      "refs": [
+        "act-es-d6-choose"
+      ]
+    },
+    {
+      "type": "activity",
+      "minutes": 5,
+      "refs": [
+        "act-es-d6-rewrite"
+      ]
+    },
+    {
+      "type": "activity",
+      "minutes": 5,
+      "refs": [
+        "act-es-d6-dialogue"
+      ]
+    },
+    {
+      "type": "journal",
+      "minutes": 10,
+      "refs": [
+        "jrn-es-d6-menu",
+        "jrn-es-d6-class"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card-es-err-deber",
+      "front": "You shouldn't work late every day.",
+      "back": "No deberías trabajar tarde todos los días.",
+      "direction": "to-target",
+      "purpose": "error-return",
+      "track": "work",
+      "target": "deberías trabajar",
+      "speak": true,
+      "hints": [
+        "advice with deber",
+        "no little word before the infinitive"
+      ],
+      "errorRef": "err-es-deber-de"
+    },
+    {
+      "id": "card-es-menu-plato-fuerte",
+      "front": "the main course (on a set menu)",
+      "back": "el plato fuerte",
+      "direction": "to-target",
+      "purpose": "capture",
+      "track": "food",
+      "target": "plato fuerte",
+      "speak": true,
+      "hints": [
+        "two words: a dish and an adjective",
+        "it comes after the soup"
+      ],
+      "captureRef": "cap-20261205-2010-b7c8"
+    },
+    {
+      "id": "card-es-menu-postre",
+      "front": "dessert",
+      "back": "el postre",
+      "direction": "to-target",
+      "purpose": "capture",
+      "track": "food",
+      "target": "postre",
+      "speak": true,
+      "hints": [
+        "a masculine noun",
+        "flan is one"
+      ],
+      "captureRef": "cap-20261205-2010-b7c8"
+    },
+    {
+      "id": "card-es-menu-pida",
+      "front": "Order the sweet bread of the day! (to a customer)",
+      "back": "¡Pida el pan dulce del día!",
+      "direction": "to-target",
+      "purpose": "capture",
+      "track": "food",
+      "target": "pida",
+      "speak": true,
+      "hints": [
+        "a formal command",
+        "the verb is pedir"
+      ],
+      "captureRef": "cap-20261205-2010-b7c8"
+    },
+    {
+      "id": "card-es-menu-pregunte",
+      "front": "Ask about the meat-free options. (to a customer)",
+      "back": "Pregunte por las opciones sin carne.",
+      "direction": "to-target",
+      "purpose": "capture",
+      "track": "food",
+      "target": "pregunte",
+      "speak": true,
+      "hints": [
+        "a formal command",
+        "the verb is preguntar"
+      ],
+      "captureRef": "cap-20261205-2010-b7c8"
+    },
+    {
+      "id": "card-es-menu-abierto",
+      "front": "Abierto de lunes a sábado.",
+      "back": "Open Monday to Saturday.",
+      "direction": "from-target",
+      "purpose": "capture",
+      "track": "travel",
+      "target": "abierto",
+      "speak": true,
+      "captureRef": "cap-20261205-2010-b7c8"
+    },
+    {
+      "id": "card-es-usted-envie",
+      "front": "Send the report today, please. (to a client)",
+      "back": "Envíe el informe hoy, por favor.",
+      "direction": "to-target",
+      "purpose": "current-module",
+      "track": "work",
+      "target": "envíe",
+      "speak": true,
+      "hints": [
+        "a formal command",
+        "the verb is enviar"
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "act-es-d6-choose",
+      "type": "choose",
+      "title": "Formal or friendly?",
+      "instructions": "Pick the form that fits who you are talking to.",
+      "items": [
+        {
+          "id": "item-es-d6-c1",
+          "stem": "Para beber hay agua ___ de jamaica.",
+          "options": [
+            "fresca",
+            "fría",
+            "dulce"
+          ],
+          "answer": "fresca",
+          "track": "food",
+          "target": "fresca",
+          "explanation": "Agua fresca is a drink of water blended with fruit or flowers."
+        },
+        {
+          "id": "item-es-d6-c2",
+          "stem": "Señora Ruiz, ___ aquí, por favor.",
+          "options": [
+            "firme",
+            "firma",
+            "firmar"
+          ],
+          "answer": "firme",
+          "track": "work",
+          "target": "firme",
+          "explanation": "A formal command to one person: firmar swaps its vowel."
+        },
+        {
+          "id": "item-es-d6-c3",
+          "stem": "Licenciado, ___ un momento, por favor.",
+          "options": [
+            "espere",
+            "espera",
+            "esperar"
+          ],
+          "answer": "espere",
+          "track": "work",
+          "target": "espere",
+          "explanation": "Formal command of esperar: the -ar verb ends in -e."
+        }
+      ]
+    },
+    {
+      "id": "act-es-d6-rewrite",
+      "type": "rewrite",
+      "title": "Make it a polite request",
+      "instructions": "Rewrite each sentence as a formal command, starting with the words given.",
+      "items": [
+        {
+          "id": "item-es-d6-r1",
+          "source": "Usted necesita llamar al proveedor.",
+          "trigger": "Por favor,",
+          "accept": [
+            "Por favor, llame al proveedor."
+          ],
+          "target": "llame",
+          "track": "work",
+          "explanation": "Formal command of llamar: the -ar verb ends in -e."
+        },
+        {
+          "id": "item-es-d6-r2",
+          "source": "Usted necesita probar el flan.",
+          "trigger": "Por favor,",
+          "accept": [
+            "Por favor, pruebe el flan."
+          ],
+          "target": "pruebe",
+          "track": "food",
+          "explanation": "probar keeps its stem change: pruebe."
+        }
+      ]
+    },
+    {
+      "id": "act-es-d6-dialogue",
+      "type": "dialogue",
+      "title": "Lunch at a fonda",
+      "instructions": "Fill each gap with the word in brackets in the right form.",
+      "context": "You order the set menu at a small restaurant.",
+      "items": [
+        {
+          "id": "item-es-d6-d1",
+          "speaker": "Mesero",
+          "stem": "Buenas tardes. ¿Qué le traigo?",
+          "track": "food"
+        },
+        {
+          "id": "item-es-d6-d2",
+          "speaker": "You",
+          "stem": "El menú del día, por favor. De primer ___, la sopa de tortilla.",
+          "track": "food",
+          "accept": [
+            "tiempo"
+          ],
+          "target": "tiempo",
+          "explanation": "On a set menu the courses are tiempos: primer tiempo is the starter."
+        },
+        {
+          "id": "item-es-d6-d3",
+          "speaker": "Mesero",
+          "stem": "Muy bien. Mañana tenemos menú especial.",
+          "track": "travel"
+        },
+        {
+          "id": "item-es-d6-d4",
+          "speaker": "You",
+          "stem": "¿A qué hora ___ mañana?",
+          "track": "travel",
+          "lemma": "abrir",
+          "accept": [
+            "abren"
+          ],
+          "target": "abren",
+          "explanation": "abrir in the ellos form: abren."
+        }
+      ]
+    }
+  ],
+  "journal": [
+    {
+      "id": "jrn-es-d6-menu",
+      "when": "daily",
+      "prompt": "Escribe el menú del día de un restaurante inventado, con dos instrucciones formales para los clientes.",
+      "promptGloss": "Write the set menu of a made-up restaurant, with two formal instructions for its customers.",
+      "suggestedLength": "4 to 6 lines",
+      "targetStructures": [
+        "usted commands",
+        "menu words"
+      ],
+      "track": "food"
+    },
+    {
+      "id": "jrn-es-d6-class",
+      "when": "after-class",
+      "prompt": "¿Qué practicaste hoy en tu clase? Escribe dos o tres frases.",
+      "promptGloss": "What did you practice in your class today? Write two or three sentences.",
+      "suggestedLength": "2 to 3 sentences"
+    }
+  ],
+  "_note": "Sample of a session built from a note with an image: the cards with purpose capture come from cap-20261205-2010-b7c8 (a set-menu board). Written for this repository, not by a live agent run."
+}

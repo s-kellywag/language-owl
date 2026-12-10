@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "kind": "corrections",
+  "courseId": "spanish-a2",
+  "sessionDate": "2026-12-01",
+  "generated": "2026-12-01T23:30:00-05:00",
+  "journal": [
+    {
+      "promptId": "jrn-es-d1-weekend",
+      "corrected": "El sábado yo fui a la playa con mi hermana. Nosotros comimos pescado y caminamos mucho. El domingo yo estudié español y vi una película.",
+      "fixes": [
+        {
+          "wrong": "comemos",
+          "right": "comimos",
+          "reason": "A finished meal on Saturday takes the preterite, not the present.",
+          "errorType": "tense-choice"
+        },
+        {
+          "wrong": "miré una película",
+          "right": "vi una película",
+          "reason": "Spanish uses ver for watching a film; mirar is closer to look at.",
+          "errorType": "vocabulary"
+        }
+      ],
+      "praise": "The time words (el sábado, el domingo) make the order of the weekend easy to follow."
+    }
+  ],
+  "responses": [
+    {
+      "itemId": "item-es-d1-r2",
+      "result": "wrong",
+      "right": "El sábado cociné arroz para la cena.",
+      "reason": "One meal on one day is a finished event: cociné. Cocinaba describes a habit.",
+      "errorType": "tense-choice"
+    }
+  ],
+  "newErrors": [
+    "err-es-cocine-imperfect"
+  ],
+  "captureReplies": [
+    {
+      "captureId": "cap-20261201-1912-a1b2",
+      "status": "built",
+      "note": "Card added: el recibo.",
+      "sessionDate": "2026-12-02"
+    }
+  ]
+}

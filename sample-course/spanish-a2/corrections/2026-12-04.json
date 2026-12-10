@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "kind": "corrections",
+  "courseId": "spanish-a2",
+  "sessionDate": "2026-12-04",
+  "generated": "2026-12-04T23:30:00-05:00",
+  "journal": [
+    {
+      "promptId": "jrn-es-d4-planes",
+      "corrected": "El sábado voy a visitar a mi tía en el campo. Vamos a cocinar una paella y luego vamos a caminar por el río. El domingo iré al cine si no llueve, y después voy a descansar en casa.",
+      "fixes": [
+        {
+          "wrong": "Vamos cocinar",
+          "right": "Vamos a cocinar",
+          "reason": "ir always needs a before the infinitive: vamos a cocinar.",
+          "errorType": "preposition"
+        },
+        {
+          "wrong": "voy descansar",
+          "right": "voy a descansar",
+          "reason": "The same pattern: voy a plus the infinitive.",
+          "errorType": "preposition"
+        }
+      ],
+      "praise": "Si no llueve is a natural way to make a plan depend on the weather."
+    }
+  ],
+  "responses": [
+    {
+      "itemId": "item-es-d4-r2",
+      "result": "wrong",
+      "right": "El año que viene voy a visitar a mis vecinos de Chile.",
+      "reason": "The plan form needs a after the verb ir: voy a visitar.",
+      "errorType": "preposition"
+    }
+  ],
+  "newErrors": [
+    "err-es-ir-a-missing-a"
+  ],
+  "captureReplies": [
+    {
+      "captureId": "cap-20261204-1830-e5f6",
+      "status": "built",
+      "note": "Covered in the Dec 5 session: deber for advice, tener que for requirements.",
+      "sessionDate": "2026-12-05"
+    }
+  ]
+}

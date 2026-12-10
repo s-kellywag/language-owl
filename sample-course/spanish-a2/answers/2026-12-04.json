@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 2,
+  "kind": "answers",
+  "courseId": "spanish-a2",
+  "sessionDate": "2026-12-04",
+  "device": "iphone",
+  "appVersion": "1.0 (1)",
+  "updated": "2026-12-04T19:45:00-05:00",
+  "minutes": 30,
+  "classToday": false,
+  "reviews": [
+    {
+      "itemId": "card-es-fut-escribire",
+      "at": "2026-12-04T19:00:00-05:00",
+      "grade": "good",
+      "deck": "today",
+      "hintsUsed": 0
+    },
+    {
+      "itemId": "card-es-fut-voy-a-llamar",
+      "at": "2026-12-04T19:01:00-05:00",
+      "grade": "easy",
+      "deck": "today",
+      "hintsUsed": 0
+    },
+    {
+      "itemId": "card-es-fut-vamos-a-cenar",
+      "at": "2026-12-04T19:02:00-05:00",
+      "grade": "good",
+      "deck": "today",
+      "hintsUsed": 0
+    },
+    {
+      "itemId": "card-es-fut-saldra",
+      "at": "2026-12-04T19:03:00-05:00",
+      "grade": "hard",
+      "deck": "today",
+      "hintsUsed": 1
+    },
+    {
+      "itemId": "card-es-fut-tendremos",
+      "at": "2026-12-04T19:04:00-05:00",
+      "grade": "good",
+      "deck": "today",
+      "hintsUsed": 0
+    },
+    {
+      "itemId": "card-es-imp-ibamos",
+      "at": "2026-12-04T19:05:00-05:00",
+      "grade": "good",
+      "deck": "today",
+      "hintsUsed": 0
+    }
+  ],
+  "responses": [
+    {
+      "itemId": "item-es-d4-c1",
+      "at": "2026-12-04T19:10:00-05:00",
+      "response": "van",
+      "result": "right",
+      "attempt": 1
+    },
+    {
+      "itemId": "item-es-d4-c2",
+      "at": "2026-12-04T19:11:00-05:00",
+      "response": "haré",
+      "result": "right",
+      "attempt": 1
+    },
+    {
+      "itemId": "item-es-d4-c3",
+      "at": "2026-12-04T19:12:00-05:00",
+      "response": "hará",
+      "result": "right",
+      "attempt": 1
+    },
+    {
+      "itemId": "item-es-d4-r1",
+      "at": "2026-12-04T19:13:00-05:00",
+      "response": "Mañana terminaré el presupuesto.",
+      "result": "right",
+      "attempt": 1
+    },
+    {
+      "itemId": "item-es-d4-r2",
+      "at": "2026-12-04T19:14:00-05:00",
+      "response": "El año que viene voy visitar a mis vecinos de Chile.",
+      "result": "not-matched",
+      "attempt": 1
+    },
+    {
+      "itemId": "item-es-d4-d2",
+      "at": "2026-12-04T19:15:00-05:00",
+      "response": "me voy a reunir",
+      "result": "right",
+      "attempt": 1
+    },
+    {
+      "itemId": "item-es-d4-d4",
+      "at": "2026-12-04T19:16:00-05:00",
+      "response": "enviaré",
+      "result": "right",
+      "attempt": 1
+    }
+  ],
+  "journal": [
+    {
+      "promptId": "jrn-es-d4-planes",
+      "at": "2026-12-04T19:40:00-05:00",
+      "text": "El sábado voy a visitar a mi tía en el campo. Vamos cocinar una paella y luego vamos a caminar por el río. El domingo iré al cine si no llueve, y después voy descansar en casa."
+    }
+  ],
+  "captures": [
+    {
+      "id": "cap-20261204-1830-e5f6",
+      "at": "2026-12-04T18:30:00-05:00",
+      "kind": "struggle-with",
+      "text": "When do I use deber and when tener que?",
+      "track": "work"
+    }
+  ]
+}

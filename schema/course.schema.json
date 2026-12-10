@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "schema/course.schema.json",
+  "title": "Course file (course.json): the language, the voice, the tracks and the modules of one course",
+  "$comment": "Version 2. One per data repository, at its root. The app reads the language, the speech voice and the interface words from here, so no language is hard-coded in the app. Checked by tools/check_session.py.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "kind", "id", "title", "level", "targetLanguage", "learnerLanguage", "ttsVoice", "dailyMinutes", "tracks", "modules", "ui"],
+  "properties": {
+    "schemaVersion": {"const": 2},
+    "kind": {"const": "course"},
+    "id": {"type": "string", "pattern": "^[a-z0-9-]{2,40}$", "description": "Stable course id; every session, answers and corrections file names it in courseId."},
+    "title": {"type": "string", "minLength": 1, "maxLength": 60},
+    "level": {"type": "string", "minLength": 1, "maxLength": 20, "description": "Free text, for example A2."},
+    "targetLanguage": {"$ref": "#/$defs/bcp47", "description": "The language being learned, BCP-47, for example es-MX."},
+    "learnerLanguage": {"$ref": "#/$defs/bcp47", "description": "The language explanations and glosses are written in, for example en-US."},
+    "ttsVoice": {"$ref": "#/$defs/bcp47", "description": "BCP-47 tag of the iOS speech voice for the target language, for example es-MX."},
+    "timeZone": {"type": "string", "maxLength": 40, "description": "IANA zone the learner's days are counted in, for example America/New_York. Omitted: the phone's zone."},
+    "dailyMinutes": {"type": "integer", "minimum": 5, "maximum": 60},
+    "primaryTrack": {"type": "string", "pattern": "^[a-z0-9-]{2,30}$", "description": "Optional headline track: every session includes it and gives it at least as many graded items as any other (rules R9, R11)."},
+    "tracks": {
+      "type": "array", "minItems": 1, "maxItems": 8,
+      "description": "Situation tracks the learner practices in. Ids are closed: a session may use only these.",
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["id", "label"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^[a-z0-9-]{2,30}$"},
+          "label": {"type": "string", "minLength": 1, "maxLength": 30}
+        }
+      }
+    },
+    "modules": {
+      "type": "array", "minItems": 1,
+      "description": "The course's own syllabus, in order. Sessions name one in moduleId.",
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["id", "title", "grammarFocus", "vocabularyThemes"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^[a-z0-9-]{2,30}$"},
+          "title": {"type": "string", "minLength": 1, "maxLength": 80},
+          "grammarFocus": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1, "maxLength": 80}},
+          "vocabularyThemes": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1, "maxLength": 60}}
+        }
+      }
+    },
+    "ui": {
+      "type": "object", "additionalProperties": false,
+      "required": ["today", "cards", "activities", "journal", "progress", "greetingMorning", "greetingAfternoon", "greetingEvening", "voiceSample", "finished"],
+      "description": "The few words the app shows in the target language (tab names, greeting, the voice sample).",
+      "properties": {
+        "today": {"$ref": "#/$defs/word"},
+        "cards": {"$ref": "#/$defs/word"},
+        "activities": {"$ref": "#/$defs/word"},
+        "journal": {"$ref": "#/$defs/word"},
+        "progress": {"$ref": "#/$defs/word"},
+        "greetingMorning": {"$ref": "#/$defs/word"},
+        "greetingAfternoon": {"$ref": "#/$defs/word"},
+        "greetingEvening": {"$ref": "#/$defs/word"},
+        "voiceSample": {"type": "string", "minLength": 1, "maxLength": 80},
+        "finished": {"$ref": "#/$defs/word"}
+      }
+    },
+    "license": {"type": "string", "maxLength": 40}
+  },
+  "$defs": {
+    "bcp47": {"type": "string", "pattern": "^[a-z]{2,3}(-[A-Za-z0-9]{2,8})*$"},
+    "word": {"type": "string", "minLength": 1, "maxLength": 30}
+  }
+}

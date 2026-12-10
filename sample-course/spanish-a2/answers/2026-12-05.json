@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 2,
+  "kind": "answers",
+  "courseId": "spanish-a2",
+  "sessionDate": "2026-12-05",
+  "device": "iphone",
+  "appVersion": "1.0 (1)",
+  "updated": "2026-12-05T19:45:00-05:00",
+  "minutes": 29,
+  "classToday": false,
+  "reviews": [
+    {
+      "itemId": "card-es-err-ir-a",
+      "at": "2026-12-05T19:00:00-05:00",
+      "grade": "good",
+      "deck": "today",
+      "hintsUsed": 0
+    },
+    {
+      "itemId": "card-es-cons-deberias",
+      "at": "2026-12-05T19:01:00-05:00",
+      "grade": "good",
+      "deck": "today",
+      "hintsUsed": 0
+    },
+    {
+      "itemId": "card-es-cons-tengo-que",
+      "at": "2026-12-05T19:02:00-05:00",
+      "grade": "easy",
+      "deck": "today",
+      "hintsUsed": 0
+    },
+    {
+      "itemId": "card-es-cons-prueba",
+      "at": "2026-12-05T19:03:00-05:00",
+      "grade": "good",
+      "deck": "today",
+      "hintsUsed": 0
+    },
+    {
+      "itemId": "card-es-cons-pregunta",
+      "at": "2026-12-05T19:04:00-05:00",
+      "grade": "good",
+      "deck": "today",
+      "hintsUsed": 0
+    },
+    {
+      "itemId": "card-es-fut-saldra",
+      "at": "2026-12-05T19:05:00-05:00",
+      "grade": "good",
+      "deck": "today",
+      "hintsUsed": 0
+    }
+  ],
+  "responses": [
+    {
+      "itemId": "item-es-d5-c1",
+      "at": "2026-12-05T19:10:00-05:00",
+      "response": "tienes que",
+      "result": "right",
+      "attempt": 1
+    },
+    {
+      "itemId": "item-es-d5-c2",
+      "at": "2026-12-05T19:11:00-05:00",
+      "response": "tienes",
+      "result": "wrong",
+      "attempt": 1
+    },
+    {
+      "itemId": "item-es-d5-c3",
+      "at": "2026-12-05T19:12:00-05:00",
+      "response": "habla",
+      "result": "right",
+      "attempt": 1
+    },
+    {
+      "itemId": "item-es-d5-r1",
+      "at": "2026-12-05T19:13:00-05:00",
+      "response": "Por favor, revisa el contrato.",
+      "result": "right",
+      "attempt": 1
+    },
+    {
+      "itemId": "item-es-d5-r2",
+      "at": "2026-12-05T19:14:00-05:00",
+      "response": "Por favor, come más verdura.",
+      "result": "right",
+      "attempt": 1
+    },
+    {
+      "itemId": "item-es-d5-d2",
+      "at": "2026-12-05T19:15:00-05:00",
+      "response": "Saluda",
+      "result": "right",
+      "attempt": 1
+    },
+    {
+      "itemId": "item-es-d5-d4",
+      "at": "2026-12-05T19:16:00-05:00",
+      "response": "Haz",
+      "result": "right",
+      "attempt": 1
+    }
+  ],
+  "journal": [
+    {
+      "promptId": "jrn-es-d5-consejos",
+      "at": "2026-12-05T19:40:00-05:00",
+      "text": "Primero, debes llegar temprano la primera semana. Segundo, tienes que preguntar cuando no entiendes algo. Tercero, no deberías de trabajar hasta tarde todos los días."
+    }
+  ],
+  "captures": [
+    {
+      "id": "cap-20261205-2010-b7c8",
+      "at": "2026-12-05T20:10:00-05:00",
+      "kind": "drill-this",
+      "text": "Lunch menu near the office. Drill the words I didn't know.",
+      "track": "food",
+      "images": [
+        {
+          "path": "answers/images/2026-12-05/cap-20261205-2010-b7c8-1.jpg",
+          "caption": "The board by the door"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 2,
+  "kind": "corrections",
+  "courseId": "spanish-a2",
+  "sessionDate": "2026-12-05",
+  "generated": "2026-12-05T23:30:00-05:00",
+  "journal": [
+    {
+      "promptId": "jrn-es-d5-consejos",
+      "corrected": "Primero, debes llegar temprano la primera semana. Segundo, tienes que preguntar cuando no entiendes algo. Tercero, no deberías trabajar hasta tarde todos los días.",
+      "fixes": [
+        {
+          "wrong": "deberías de trabajar",
+          "right": "deberías trabajar",
+          "reason": "For advice, deber goes straight to the infinitive with no de.",
+          "errorType": "preposition"
+        }
+      ],
+      "praise": "Primero, segundo, tercero give the advice a clear shape."
+    }
+  ],
+  "responses": [],
+  "newErrors": [
+    "err-es-deber-de"
+  ],
+  "captureReplies": [
+    {
+      "captureId": "cap-20261205-2010-b7c8",
+      "status": "built",
+      "note": "Five cards from your menu photo are in the Dec 6 session, plus usted commands like the ones on the board.",
+      "sessionDate": "2026-12-06",
+      "fromImages": [
+        "menú del día",
+        "primer tiempo",
+        "plato fuerte",
+        "postre",
+        "agua fresca",
+        "¡Pida el pan dulce del día!",
+        "Pregunte por las opciones sin carne.",
+        "abierto de lunes a sábado",
+        "usted commands: pida, pregunte"
+      ]
+    }
+  ]
+}

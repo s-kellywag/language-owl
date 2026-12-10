@@ -1,0 +1,266 @@
+{
+  "schemaVersion": 2,
+  "kind": "session",
+  "courseId": "spanish-a2",
+  "date": "2026-12-03",
+  "generated": "2026-12-02T03:30:00-05:00",
+  "generatedBy": "sample-generator",
+  "reviewStatus": "unchecked",
+  "moduleId": "imperfect",
+  "grammarNote": "Use the imperfect for background, habits and how things used to be. Regular -ar verbs take -aba and -er or -ir verbs take -ía.",
+  "grammarPoints": [
+    {
+      "label": "-ar verbs: -aba",
+      "example": "cantar: canto, cantaba"
+    },
+    {
+      "label": "-er and -ir verbs: -ía",
+      "example": "leer: leo, leía"
+    }
+  ],
+  "grammarDetail": "Only three verbs are irregular in the imperfect: ser (era, éramos), ir (iba, íbamos) and ver (veía). A useful pattern: the imperfect sets the scene and the preterite interrupts it. Mientras hablaba, sonó el teléfono.",
+  "targetMinutes": 35,
+  "blocks": [
+    {
+      "type": "flashcards",
+      "minutes": 10,
+      "refs": [
+        "card-es-imp-trabajaba",
+        "card-es-imp-viviamos",
+        "card-es-imp-hacia",
+        "card-es-imp-ibamos"
+      ]
+    },
+    {
+      "type": "activity",
+      "minutes": 5,
+      "refs": [
+        "act-es-d3-choose"
+      ]
+    },
+    {
+      "type": "activity",
+      "minutes": 5,
+      "refs": [
+        "act-es-d3-rewrite"
+      ]
+    },
+    {
+      "type": "activity",
+      "minutes": 5,
+      "refs": [
+        "act-es-d3-dialogue"
+      ]
+    },
+    {
+      "type": "journal",
+      "minutes": 10,
+      "refs": [
+        "jrn-es-d3-barrio",
+        "jrn-es-d3-class"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card-es-imp-trabajaba",
+      "front": "When I was young, I worked in a bakery.",
+      "back": "Cuando era joven, trabajaba en una panadería.",
+      "direction": "to-target",
+      "purpose": "current-module",
+      "track": "work",
+      "target": "trabajaba",
+      "speak": true,
+      "hints": [
+        "a habit in the past",
+        "the verb is trabajar"
+      ]
+    },
+    {
+      "id": "card-es-imp-viviamos",
+      "front": "We used to live near the beach.",
+      "back": "Vivíamos cerca de la playa.",
+      "direction": "to-target",
+      "purpose": "current-module",
+      "track": "neighbors",
+      "target": "vivíamos",
+      "speak": true,
+      "hints": [
+        "nosotros, used to",
+        "the verb is vivir"
+      ]
+    },
+    {
+      "id": "card-es-imp-hacia",
+      "front": "It was cold and it was raining.",
+      "back": "Hacía frío y llovía.",
+      "direction": "to-target",
+      "purpose": "current-module",
+      "track": "travel",
+      "target": "hacía",
+      "speak": true,
+      "hints": [
+        "weather uses hacer",
+        "background, not an event"
+      ]
+    },
+    {
+      "id": "card-es-imp-ibamos",
+      "front": "Every summer we went to the mountains.",
+      "back": "Cada verano íbamos a la montaña.",
+      "direction": "to-target",
+      "purpose": "current-module",
+      "track": "travel",
+      "target": "íbamos",
+      "speak": true,
+      "hints": [
+        "ir is irregular in this tense",
+        "nosotros form"
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "id": "act-es-d3-choose",
+      "type": "choose",
+      "title": "Background or event?",
+      "instructions": "Pick the form that fits: a habit or background, or a single event.",
+      "items": [
+        {
+          "id": "item-es-d3-c1",
+          "stem": "Antes, la oficina ___ en el centro.",
+          "options": [
+            "estaba",
+            "estuvo",
+            "está"
+          ],
+          "answer": "estaba",
+          "track": "work",
+          "target": "estaba",
+          "explanation": "How things were before: imperfect."
+        },
+        {
+          "id": "item-es-d3-c2",
+          "stem": "De pequeño, siempre ___ con mis abuelos los domingos.",
+          "options": [
+            "comía",
+            "comí",
+            "como"
+          ],
+          "answer": "comía",
+          "track": "food",
+          "target": "comía",
+          "explanation": "siempre plus a childhood habit: imperfect."
+        },
+        {
+          "id": "item-es-d3-c3",
+          "stem": "Mientras el jefe ___, sonó el teléfono.",
+          "options": [
+            "hablaba",
+            "habló",
+            "habla"
+          ],
+          "answer": "hablaba",
+          "track": "work",
+          "target": "hablaba",
+          "explanation": "The ongoing scene that gets interrupted takes the imperfect."
+        }
+      ]
+    },
+    {
+      "id": "act-es-d3-rewrite",
+      "type": "rewrite",
+      "title": "How it used to be",
+      "instructions": "Rewrite the sentence about the past, starting with the word given.",
+      "items": [
+        {
+          "id": "item-es-d3-r1",
+          "source": "Ahora uso el tren para ir al trabajo.",
+          "trigger": "Antes",
+          "accept": [
+            "Antes usaba el tren para ir al trabajo."
+          ],
+          "target": "usaba",
+          "track": "work",
+          "explanation": "A past habit: imperfect, yo form."
+        },
+        {
+          "id": "item-es-d3-r2",
+          "source": "Ahora mis vecinos tienen un perro.",
+          "trigger": "Antes",
+          "accept": [
+            "Antes mis vecinos tenían un perro."
+          ],
+          "target": "tenían",
+          "track": "neighbors",
+          "explanation": "A past state: imperfect, ellos form."
+        }
+      ]
+    },
+    {
+      "id": "act-es-d3-dialogue",
+      "type": "dialogue",
+      "title": "The early days",
+      "instructions": "Fill each gap with the right form of the verb in brackets.",
+      "context": "A new colleague asks about the company's first years.",
+      "items": [
+        {
+          "id": "item-es-d3-d1",
+          "speaker": "Ana",
+          "stem": "¿Cómo era la empresa al principio?",
+          "track": "work"
+        },
+        {
+          "id": "item-es-d3-d2",
+          "speaker": "You",
+          "stem": "Muy pequeña. Solo ___ cinco personas.",
+          "track": "work",
+          "lemma": "ser",
+          "accept": [
+            "éramos"
+          ],
+          "target": "éramos",
+          "explanation": "ser is irregular in the imperfect: éramos."
+        },
+        {
+          "id": "item-es-d3-d3",
+          "speaker": "Ana",
+          "stem": "¿Y dónde trabajaban?",
+          "track": "work"
+        },
+        {
+          "id": "item-es-d3-d4",
+          "speaker": "You",
+          "stem": "En un garaje. No ___ oficina propia.",
+          "track": "work",
+          "lemma": "tener",
+          "accept": [
+            "teníamos"
+          ],
+          "target": "teníamos",
+          "explanation": "A past state: imperfect, nosotros form."
+        }
+      ]
+    }
+  ],
+  "journal": [
+    {
+      "id": "jrn-es-d3-barrio",
+      "when": "daily",
+      "prompt": "¿Cómo era tu barrio cuando eras pequeño o pequeña? Describe tres cosas.",
+      "promptGloss": "What was your neighborhood like when you were a child? Describe three things.",
+      "suggestedLength": "3 to 5 sentences",
+      "targetStructures": [
+        "imperfect"
+      ],
+      "track": "neighbors"
+    },
+    {
+      "id": "jrn-es-d3-class",
+      "when": "after-class",
+      "prompt": "¿Qué practicaste hoy en tu clase? Escribe dos o tres frases.",
+      "promptGloss": "What did you practice in your class today? Write two or three sentences.",
+      "suggestedLength": "2 to 3 sentences"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 2,
+  "kind": "corrections",
+  "courseId": "spanish-a2",
+  "sessionDate": "2026-12-03",
+  "generated": "2026-12-03T23:30:00-05:00",
+  "journal": [
+    {
+      "promptId": "jrn-es-d3-barrio",
+      "corrected": "Cuando era pequeño, mi barrio era muy tranquilo. Había un parque grande y los niños jugaban allí todas las tardes. Mi vecino tenía una tienda pequeña y siempre me daba caramelos.",
+      "fixes": [
+        {
+          "wrong": "jugaron",
+          "right": "jugaban",
+          "reason": "Todas las tardes marks a habit, so the imperfect fits.",
+          "errorType": "tense-choice"
+        }
+      ],
+      "praise": "Había, tenía and daba paint the background exactly the way the imperfect should."
+    }
+  ],
+  "responses": [],
+  "newErrors": []
+}

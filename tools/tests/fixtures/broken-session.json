@@ -1,0 +1,298 @@
+{
+  "schemaVersion": 2,
+  "kind": "session",
+  "courseId": "spanish-a2",
+  "date": "2026-12-01",
+  "generated": "2026-11-30T03:30:00-05:00",
+  "generatedBy": "nightly-agent",
+  "reviewStatus": "native-checked",
+  "moduleId": "preterite",
+  "grammarNote": "Use the preterite for actions that finished at a clear point, like ayer or el lunes. Regular -ar verbs end in -é for yo and -ó for él or ella.",
+  "grammarPoints": [
+    {
+      "label": "-ar verbs: -é, -aste, -ó",
+      "example": "trabajar: trabajo, trabajé"
+    },
+    {
+      "label": "-er and -ir verbs: -í, -iste, -ió",
+      "example": "vivir: vivo, viví"
+    }
+  ],
+  "grammarDetail": "Regular preterite endings. -ar: -é, -aste, -ó, -amos, -aron. -er and -ir: -í, -iste, -ió, -imos, -ieron. Spelling changes keep the sound: llegar becomes llegué, empezar becomes empecé. Ir and ser share one irregular set: fui, fuiste, fue, fuimos, fueron.",
+  "targetMinutes": 35,
+  "blocks": [
+    {
+      "type": "flashcards",
+      "minutes": 12,
+      "refs": [
+        "card-es-pret-llame",
+        "card-es-pret-terminaste",
+        "card-es-pret-compro",
+        "card-es-pret-fui",
+        "card-es-pret-comimos",
+        "card-es-anoche"
+      ]
+    },
+    {
+      "type": "activity",
+      "minutes": 5,
+      "refs": [
+        "act-es-d1-choose"
+      ]
+    },
+    {
+      "type": "activity",
+      "minutes": 5,
+      "refs": [
+        "act-es-d1-rewrite"
+      ]
+    },
+    {
+      "type": "activity",
+      "minutes": 5,
+      "refs": [
+        "act-es-d1-dialogue"
+      ]
+    },
+    {
+      "type": "journal",
+      "minutes": 10,
+      "refs": [
+        "jrn-es-d1-weekend",
+        "jrn-es-d1-class"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card-es-pret-llame",
+      "front": "Llamé al cliente ayer (I called the client yesterday).",
+      "back": "Llamé al cliente ayer.",
+      "direction": "to-target",
+      "purpose": "current-module",
+      "track": "work",
+      "target": "llamé",
+      "speak": true,
+      "hints": [
+        "preterite, yo form",
+        "the verb is llamar"
+      ],
+      "chain": [
+        "llamar",
+        "llamé"
+      ]
+    },
+    {
+      "id": "card-es-pret-terminaste",
+      "front": "Did you finish the report?",
+      "back": "¿Terminaste el informe?",
+      "direction": "to-target",
+      "purpose": "current-module",
+      "track": "work",
+      "target": "terminaste",
+      "speak": true,
+      "hints": [
+        "tú form, a finished action",
+        "the verb is terminar"
+      ]
+    },
+    {
+      "id": "card-es-pret-compro",
+      "front": "She bought bread at the market.",
+      "back": "Compró pan en el mercado.",
+      "direction": "to-target",
+      "purpose": "current-module",
+      "track": "salsa-dancing",
+      "target": "compró",
+      "speak": true,
+      "hints": [
+        "él or ella form",
+        "the verb is comprar"
+      ]
+    },
+    {
+      "id": "card-es-pret-fui",
+      "front": "I went to the airport by taxi.",
+      "back": "Fui al aeropuerto en taxi.",
+      "direction": "to-target",
+      "purpose": "current-module",
+      "track": "travel",
+      "target": "fui",
+      "speak": true,
+      "hints": [
+        "ir is irregular in the preterite",
+        "it is the same form as ser"
+      ]
+    },
+    {
+      "id": "card-es-pret-comimos",
+      "front": "We ate with the neighbors on Sunday.",
+      "back": "Comimos con los vecinos el domingo.",
+      "direction": "to-target",
+      "purpose": "current-module",
+      "track": "neighbors",
+      "target": "comimos",
+      "speak": true,
+      "hints": [
+        "nosotros form of an -er verb",
+        "the verb is comer"
+      ]
+    },
+    {
+      "id": "card-es-anoche",
+      "front": "anoche",
+      "back": "last night",
+      "direction": "from-target",
+      "purpose": "current-module",
+      "track": "neighbors",
+      "target": "anoche",
+      "speak": true
+    }
+  ],
+  "activities": [
+    {
+      "id": "act-es-d1-choose",
+      "type": "choose",
+      "title": "Pick the preterite form",
+      "instructions": "Each sentence is about a finished moment. Pick the form that fits.",
+      "items": [
+        {
+          "id": "item-es-d1-c1",
+          "stem": "Ayer ___ tres correos y llamé al equipo.",
+          "options": [
+            "envié",
+            "envío",
+            "enviaba"
+          ],
+          "answer": "envié",
+          "track": "work",
+          "target": "envié",
+          "explanation": "A finished action yesterday takes the preterite."
+        },
+        {
+          "id": "item-es-d1-c2",
+          "stem": "La reunión ___ a las nueve en punto.",
+          "options": [
+            "empezó",
+            "empieza",
+            "empezaba"
+          ],
+          "answer": "empezó",
+          "track": "work",
+          "target": "empezó",
+          "explanation": "A start at a clock time is a single event: preterite."
+        },
+        {
+          "id": "item-es-d1-c3",
+          "stem": "El tren ___ con veinte minutos de retraso.",
+          "options": [
+            "llegó",
+            "llega",
+            "llegaba"
+          ],
+          "answer": "llegó",
+          "track": "travel",
+          "target": "llegó",
+          "explanation": "One arrival, already over: preterite, él form."
+        }
+      ]
+    },
+    {
+      "id": "act-es-d1-rewrite",
+      "type": "rewrite",
+      "title": "Move it to the past",
+      "instructions": "Rewrite the sentence so it happened in the past. Start with the words given.",
+      "items": [
+        {
+          "id": "item-es-d1-r1",
+          "source": "Hoy hablo con mi jefa.",
+          "trigger": "Ayer",
+          "accept": [
+            "Ayer hablé con mi jefa."
+          ],
+          "target": "hablé",
+          "track": "work",
+          "explanation": "Ayer marks a finished day, so hablo becomes the preterite."
+        },
+        {
+          "id": "item-es-d1-r2",
+          "source": "Hoy cocino arroz para la cena.",
+          "trigger": "El sábado",
+          "accept": [
+            "El sábado cociné arroz para la cena."
+          ],
+          "target": "cociné",
+          "track": "food",
+          "explanation": "One meal on one day: preterite, yo form."
+        }
+      ]
+    },
+    {
+      "id": "act-es-d1-dialogue",
+      "type": "dialogue",
+      "title": "Monday at the office",
+      "instructions": "Fill each gap with the right form of the verb in brackets.",
+      "context": "Monday morning, by the coffee machine.",
+      "items": [
+        {
+          "id": "item-es-d1-d1",
+          "speaker": "Marta",
+          "stem": "¡Hola! ¿Qué tal el fin de semana?",
+          "track": "work"
+        },
+        {
+          "id": "item-es-d1-d2",
+          "speaker": "You",
+          "stem": "Muy bien. El sábado ___ al cine con unos amigos.",
+          "track": "work",
+          "lemma": "ir",
+          "accept": [
+            "fuimos"
+          ],
+          "target": "fuimos",
+          "explanation": "We went: ir in the preterite, nosotros form."
+        },
+        {
+          "id": "item-es-d1-d3",
+          "speaker": "Marta",
+          "stem": "¡Qué bien! ¿Y el domingo?",
+          "track": "work"
+        },
+        {
+          "id": "item-es-d1-d4",
+          "speaker": "You",
+          "stem": "El domingo ___ todo el día en casa.",
+          "track": "work",
+          "lemma": "descansar",
+          "accept": [
+            "descansé"
+          ],
+          "target": "descansé",
+          "explanation": "A whole finished day: preterite, yo form."
+        }
+      ]
+    }
+  ],
+  "journal": [
+    {
+      "id": "jrn-es-d1-weekend",
+      "when": "daily",
+      "prompt": "¿Qué hiciste el fin de semana pasado? Escribe tres o cuatro frases.",
+      "promptGloss": "What did you do last weekend? Write three or four sentences.",
+      "suggestedLength": "3 to 4 sentences",
+      "targetStructures": [
+        "preterite"
+      ],
+      "track": "neighbors"
+    },
+    {
+      "id": "jrn-es-d1-class",
+      "when": "after-class",
+      "prompt": "¿Qué practicaste hoy en tu clase? Escribe dos o tres frases.",
+      "promptGloss": "What did you practice in your class today? Write two or three sentences.",
+      "suggestedLength": "2 to 3 sentences"
+    }
+  ],
+  "_firstDay": "true",
+  "_note": "Deliberately broken copy of the first Spanish sample day. tools/tests checks the checker refuses it."
+}

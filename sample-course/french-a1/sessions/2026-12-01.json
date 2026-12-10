@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 2,
+  "kind": "session",
+  "courseId": "french-a1",
+  "date": "2026-12-01",
+  "generated": "2026-11-30T03:30:00-05:00",
+  "generatedBy": "sample-generator",
+  "reviewStatus": "unchecked",
+  "moduleId": "hello",
+  "grammarNote": "French nouns are masculine or feminine, and the article shows which. Je becomes j' before a vowel.",
+  "grammarPoints": [
+    {
+      "label": "le, la, l'",
+      "example": "le café, la table, l'eau"
+    }
+  ],
+  "grammarDetail": "Avoir in the present: j'ai, tu as, il a, nous avons, vous avez, ils ont. Aller: je vais, tu vas, il va, nous allons, vous allez, ils vont. Vous is polite or plural; tu is for friends.",
+  "targetMinutes": 20,
+  "blocks": [
+    {
+      "type": "flashcards",
+      "minutes": 8,
+      "refs": [
+        "card-fr-voudrais",
+        "card-fr-gare",
+        "card-fr-appelle",
+        "card-fr-addition"
+      ]
+    },
+    {
+      "type": "activity",
+      "minutes": 6,
+      "refs": [
+        "act-fr-d1-choose"
+      ]
+    },
+    {
+      "type": "journal",
+      "minutes": 6,
+      "refs": [
+        "jrn-fr-d1-moi"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "card-fr-voudrais",
+      "front": "I would like a coffee, please.",
+      "back": "Je voudrais un café, s'il vous plaît.",
+      "direction": "to-target",
+      "purpose": "current-module",
+      "track": "cafe",
+      "target": "voudrais",
+      "speak": true,
+      "hints": [
+        "a polite way to order",
+        "the verb is vouloir"
+      ]
+    },
+    {
+      "id": "card-fr-gare",
+      "front": "Where is the station?",
+      "back": "Où est la gare ?",
+      "direction": "to-target",
+      "purpose": "current-module",
+      "track": "getting-around",
+      "target": "la gare",
+      "speak": true,
+      "hints": [
+        "a feminine noun",
+        "trains leave from here"
+      ]
+    },
+    {
+      "id": "card-fr-appelle",
+      "front": "My name is Léa.",
+      "back": "Je m'appelle Léa.",
+      "direction": "to-target",
+      "purpose": "current-module",
+      "track": "people",
+      "target": "m'appelle",
+      "speak": true,
+      "hints": [
+        "a reflexive verb",
+        "the verb is s'appeler"
+      ]
+    },
+    {
+      "id": "card-fr-addition",
+      "front": "l'addition",
+      "back": "the check",
+      "direction": "from-target",
+      "purpose": "current-module",
+      "track": "cafe",
+      "target": "l'addition",
+      "speak": true
+    }
+  ],
+  "activities": [
+    {
+      "id": "act-fr-d1-choose",
+      "type": "choose",
+      "title": "Pick the right word",
+      "instructions": "Pick the word that completes the sentence.",
+      "items": [
+        {
+          "id": "item-fr-d1-c1",
+          "stem": "___ coûte combien ?",
+          "options": [
+            "Ça",
+            "Ce",
+            "Cette"
+          ],
+          "answer": "Ça",
+          "track": "cafe",
+          "target": "ça",
+          "explanation": "Ça is the everyday word for that or it when you point at something."
+        },
+        {
+          "id": "item-fr-d1-c2",
+          "stem": "J'___ vingt-cinq ans.",
+          "options": [
+            "ai",
+            "suis",
+            "as"
+          ],
+          "answer": "ai",
+          "track": "people",
+          "target": "ai",
+          "explanation": "French gives your age with avoir: j'ai, I have."
+        },
+        {
+          "id": "item-fr-d1-c3",
+          "stem": "Nous ___ au musée en bus.",
+          "options": [
+            "allons",
+            "allez",
+            "vont"
+          ],
+          "answer": "allons",
+          "track": "getting-around",
+          "target": "allons",
+          "explanation": "nous form of aller."
+        }
+      ]
+    }
+  ],
+  "journal": [
+    {
+      "id": "jrn-fr-d1-moi",
+      "when": "daily",
+      "prompt": "Présente-toi en trois phrases : ton prénom, ta ville et ce que tu aimes.",
+      "promptGloss": "Introduce yourself in three sentences: your first name, your city and what you like.",
+      "suggestedLength": "3 sentences",
+      "targetStructures": [
+        "s'appeler",
+        "habiter",
+        "aimer"
+      ],
+      "track": "people"
+    }
+  ],
+  "_firstDay": "true"
+}

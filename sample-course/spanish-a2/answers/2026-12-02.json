@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 2,
+  "kind": "answers",
+  "courseId": "spanish-a2",
+  "sessionDate": "2026-12-02",
+  "device": "iphone",
+  "appVersion": "1.0 (1)",
+  "updated": "2026-12-02T19:45:00-05:00",
+  "minutes": 28,
+  "classToday": false,
+  "reviews": [
+    {
+      "itemId": "card-es-recibo",
+      "at": "2026-12-02T19:00:00-05:00",
+      "grade": "good",
+      "deck": "today",
+      "hintsUsed": 0
+    },
+    {
+      "itemId": "card-es-pret-hice",
+      "at": "2026-12-02T19:01:00-05:00",
+      "grade": "good",
+      "deck": "today",
+      "hintsUsed": 0
+    },
+    {
+      "itemId": "card-es-pret-tuvimos",
+      "at": "2026-12-02T19:02:00-05:00",
+      "grade": "hard",
+      "deck": "today",
+      "hintsUsed": 1
+    },
+    {
+      "itemId": "card-es-pret-estuve",
+      "at": "2026-12-02T19:03:00-05:00",
+      "grade": "good",
+      "deck": "today",
+      "hintsUsed": 0
+    },
+    {
+      "itemId": "card-es-err-cocine",
+      "at": "2026-12-02T19:04:00-05:00",
+      "grade": "good",
+      "deck": "today",
+      "hintsUsed": 0
+    },
+    {
+      "itemId": "card-es-pret-fui",
+      "at": "2026-12-02T19:05:00-05:00",
+      "grade": "good",
+      "deck": "today",
+      "hintsUsed": 0
+    }
+  ],
+  "responses": [
+    {
+      "itemId": "item-es-d2-c1",
+      "at": "2026-12-02T19:10:00-05:00",
+      "response": "Podiste",
+      "result": "wrong",
+      "attempt": 1
+    },
+    {
+      "itemId": "item-es-d2-c2",
+      "at": "2026-12-02T19:11:00-05:00",
+      "response": "hizo",
+      "result": "right",
+      "attempt": 1
+    },
+    {
+      "itemId": "item-es-d2-c3",
+      "at": "2026-12-02T19:12:00-05:00",
+      "response": "estuvimos",
+      "result": "right",
+      "attempt": 1
+    },
+    {
+      "itemId": "item-es-d2-r1",
+      "at": "2026-12-02T19:13:00-05:00",
+      "response": "Ayer tuve una llamada con el proveedor.",
+      "result": "right",
+      "attempt": 1
+    },
+    {
+      "itemId": "item-es-d2-r2",
+      "at": "2026-12-02T19:14:00-05:00",
+      "response": "El viernes mis vecinos hicieron una fiesta.",
+      "result": "right",
+      "attempt": 1
+    },
+    {
+      "itemId": "item-es-d2-d2",
+      "at": "2026-12-02T19:15:00-05:00",
+      "response": "hubo",
+      "result": "right",
+      "attempt": 1
+    },
+    {
+      "itemId": "item-es-d2-d4",
+      "at": "2026-12-02T19:16:00-05:00",
+      "response": "volví",
+      "result": "right",
+      "attempt": 1
+    }
+  ],
+  "journal": [
+    {
+      "promptId": "jrn-es-d2-problem",
+      "at": "2026-12-02T19:40:00-05:00",
+      "text": "La semana pasada tuve un problema con un proveedor. El envío no llegó a tiempo y el cliente estaba enojado. Llamé al proveedor y él decía que el camión tenía un problema. Al final resolvimos el problema y el cliente recibió todo en el lunes."
+    }
+  ],
+  "captures": [
+    {
+      "id": "cap-20261202-2040-c3d4",
+      "at": "2026-12-02T20:40:00-05:00",
+      "kind": "want-to-say",
+      "text": "How do I say 'I'll get back to you tomorrow' in an email?",
+      "track": "work"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 2,
+  "kind": "error-log",
+  "courseId": "spanish-a2",
+  "_note": "Written and read by the nightly agent only. Each entry returns as an error-return card.",
+  "entries": [
+    {
+      "id": "err-es-cocine-imperfect",
+      "first": "2026-12-01",
+      "errorType": "tense-choice",
+      "wrong": "cocinaba",
+      "right": "cociné",
+      "returnedOn": [
+        "2026-12-02"
+      ]
+    },
+    {
+      "id": "err-es-en-before-day",
+      "first": "2026-12-02",
+      "errorType": "preposition",
+      "wrong": "en el lunes",
+      "right": "el lunes",
+      "returnedOn": []
+    },
+    {
+      "id": "err-es-ir-a-missing-a",
+      "first": "2026-12-04",
+      "errorType": "preposition",
+      "wrong": "vamos cocinar",
+      "right": "vamos a cocinar",
+      "returnedOn": [
+        "2026-12-05"
+      ]
+    },
+    {
+      "id": "err-es-deber-de",
+      "first": "2026-12-05",
+      "errorType": "preposition",
+      "wrong": "deberías de trabajar",
+      "right": "deberías trabajar",
+      "returnedOn": []
+    }
+  ]
+}

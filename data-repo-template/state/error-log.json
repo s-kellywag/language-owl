@@ -1,0 +1,7 @@
+{
+  "schemaVersion": 2,
+  "kind": "error-log",
+  "courseId": "my-course",
+  "_note": "Written and read by the nightly agent only. Each entry returns as an error-return card.",
+  "entries": []
+}

@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 2,
+  "kind": "course",
+  "id": "french-a1",
+  "title": "French A1: first steps",
+  "level": "A1",
+  "targetLanguage": "fr-FR",
+  "learnerLanguage": "en-US",
+  "ttsVoice": "fr-FR",
+  "timeZone": "America/New_York",
+  "dailyMinutes": 20,
+  "primaryTrack": "cafe",
+  "tracks": [
+    {
+      "id": "cafe",
+      "label": "At the café"
+    },
+    {
+      "id": "getting-around",
+      "label": "Getting around"
+    },
+    {
+      "id": "people",
+      "label": "Meeting people"
+    }
+  ],
+  "modules": [
+    {
+      "id": "hello",
+      "title": "Hello, ordering and asking the way",
+      "grammarFocus": [
+        "je, tu, vous",
+        "avoir and aller in the present"
+      ],
+      "vocabularyThemes": [
+        "the café",
+        "the station",
+        "introductions"
+      ]
+    }
+  ],
+  "ui": {
+    "today": "Aujourd'hui",
+    "cards": "Cartes",
+    "activities": "Activités",
+    "journal": "Journal",
+    "progress": "Progrès",
+    "greetingMorning": "Bonjour",
+    "greetingAfternoon": "Bon après-midi",
+    "greetingEvening": "Bonsoir",
+    "voiceSample": "Bonjour, comment allez-vous ?",
+    "finished": "Terminé !"
+  },
+  "license": "CC BY 4.0"
+}

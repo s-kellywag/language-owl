@@ -1,0 +1,4 @@
+// Committed build settings. Your own values go in Config.xcconfig (gitignored); copy Config.example.xcconfig.
+GITHUB_CLIENT_ID =
+DEVELOPMENT_TEAM =
+#include? "Config.xcconfig"
