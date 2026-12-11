@@ -41,6 +41,7 @@ python3 -m unittest discover -s tools/tests
 cd app
 xcodegen generate
 xcodebuild -scheme LanguageOwl -destination 'platform=iOS Simulator,name=iPhone 17' test
+# No "iPhone 17"? Use any name from: xcrun simctl list devices available
 open LanguageOwl.xcodeproj   # then Run
 ```
 
