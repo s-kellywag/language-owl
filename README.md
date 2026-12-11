@@ -1,5 +1,7 @@
 # Language Owl
 
+> **About this repo:** a de-identified, generally adoptable version of an app its author uses daily for their own language study. Personal answers, journal entries and course material are replaced with sample courses written from scratch, and the language, voice and data repository are configurable so any learner can adopt it.
+
 An iPhone app plus an overnight agent that writes tomorrow's lesson from today's answers. During the day the
 learner does a short session on the phone: flashcards, three small activities and a journal prompt. The app saves
 the answers to the learner's own private GitHub repository. Each night a Claude agent reads them, corrects the
